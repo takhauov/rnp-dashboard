@@ -4687,7 +4687,7 @@ function ovPeriodLabel(key, n){
    Зелёный — последняя загрузка без ошибок и не старше 36 часов; красный — ошибка, загрузка давно не приходила или ключ истекает
    через 3 дня и раньше; жёлтый — журнала ещё нет. У ЯМ срока ключа в API нет. ---- */
 const SYNC_SOURCES=[{ch:'wb',label:'WB'},{ch:'ozon',label:'Ozon'},{ch:'ym',label:'Я.Маркет'}];
-const SYNC_TIME={ozon:'16:00', wb:'21:00', ym:'04:00'};   // ежедневный запуск загрузки (МСК)
+const SYNC_TIME={ozon:'12:00', wb:'13:00', ym:'04:00'};   // ежедневный запуск загрузки (МСК)
 let ovSyncLogs={}, ovSyncAt=0;
 const keyDaysLeft=iso=>Math.round((Date.parse(iso.slice(0,10))-Date.parse(todayStr()))/864e5);   // сегодня — 0, завтра — 1
 const keyDateRu=iso=>fmtDate(iso.slice(0,10));
